@@ -5,7 +5,7 @@ overview pages
 * [organize_files](organize_files)
 * [git_setup](git_setup)
 * [pre_model](pre_model)
-* [prep species data]()
+* [prep species data](Prepping Species Data)
 
 modeling steps
  
