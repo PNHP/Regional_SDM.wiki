@@ -31,21 +31,17 @@ Overview of what we need:
 Here's my thoughts about how this may fit together (windows command for creating this: `tree RegionalSDM /A > sdmTree.txt`)
 
 ```
-G:\REGIONALSDM
+E:\REGIONALSDM
 +---databases
 +---env_vars
-|   +---brick
-|   +---geotiffs
-|   \---nativeR
+|   \---old
 +---inputs
 |   +---background
 |   \---species
 |       \---glypmuhl
-|           +---point_data
-|           \---polygon_data
 +---outputs
 |   \---glypmuhl
-|       +---grids
+|       +---shapefiles
 |       +---metadata
 |       \---rdata
 \---scripts
