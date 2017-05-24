@@ -5,6 +5,7 @@ overview pages
 * [Prepping Species Data](PreppingSpeciesData)
 * [Prepping Environmental Data](Prepping_Environmental_Data)
 * [Adding Additional Environmental Variables to the Input Data](Adding_EnvVars_to_List)
+* [Correlations Among Variables](Variable_Correlations)
 * [git_setup](git_setup)
 * [pre_model](pre_model)
 
