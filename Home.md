@@ -2,7 +2,7 @@ Welcome to the Aquatic Regional_SDM wiki!
 
 ## Modeling Background and Approach
 
-The modeling approach presented here is the aquatic analogue the methods developed by the NY, PA, VA, and FL Natural Heritage Programs for distribution modeling of aquatic (lotic) species using Random Forests. Compared to our terrestrial approach which is based on 30m pixels, we use the "stream reach" as the equivalent modeling unit. Therefore, if a source feature intersects with (is assigned to) four reaches, then your “polygon” equals those four contiguous reaches.  
+The modeling approach presented here is the aquatic analogue to the methods developed by the NY, PA, VA, and FL Natural Heritage Programs for distribution modeling of aquatic (lotic) species using Random Forests. Compared to our terrestrial approach which is based on 30m pixels, we use the "stream reach" as the equivalent modeling unit. Therefore, if a source feature intersects with (is assigned to) four reaches, then your “polygon” equals those four contiguous reaches.  
 
 ## Overview of steps
 
