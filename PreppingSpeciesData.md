@@ -1,6 +1,6 @@
-
 # Background
-Modeling units
+
+This serves as a guide to examine, compile an preproprocess species data for use in our aquatic modeling approach.  As stated in the introduction of this Wiki, the modeling units for this project are the NHD stream reaches (and associated catchments).
 
 ## Output format
 Ultimately, we are looking to produce a CSV file that shows the intersection between aquatic Element Occurence Source Features and stream reaches. Currently (2017-05-23), the input format is a csv file that looks like this:
@@ -43,3 +43,8 @@ In this case, we can make the assumption that the mussel only occurs in the larg
 
 # Recommended GIS Methods
 We're currently working on series of Python-based tools to assist with the preparation of model training data. In the meantime here are some recommendation procedures for prepping the data.
+
+_Still Developing_
+* Near Features
+* Spatial Join
+* Merge tables form the three types of source features after spatial joins
