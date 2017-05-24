@@ -1,4 +1,4 @@
-* [Home](Home)
+* [Aquatic Species Distribution Modeling](Aquatic Species Distribution Modeling)
 
 overview pages
 * [Organizing Files](organize_files)
