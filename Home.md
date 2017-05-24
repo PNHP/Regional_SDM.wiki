@@ -2,8 +2,7 @@ Welcome to the Aquatic Regional_SDM wiki!
 
 ## Modeling Background and Approach
 
-I think the best analogy to terrestrial modeling is reach==pixel. So if a source feature intersects with (is assigned to) four reaches, then your “polygon” equals those four contiguous reaches.  That’s what you could assign your RA to and that group of four reaches is what you sample from when sampling (which could now work the same way we have it for the terrestrial system). 
-
+The modeling approach presented here is the aquatic analogue the methods developed by the NY, PA, VA, and FL Natural Heritage Programs for distribution modeling of aquatic (lotic) species using Random Forests. Compared to our terrestrial approach which is based on 30m pixels, we use the "stream reach" as the equivalent modeling unit. Therefore, if a source feature intersects with (is assigned to) four reaches, then your “polygon” equals those four contiguous reaches.  
 
 ## Overview of steps
 
