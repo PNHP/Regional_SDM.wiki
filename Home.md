@@ -6,8 +6,9 @@ The modeling approach presented here is the aquatic analogue the methods develop
 
 ## Overview of steps
 
-Here is the big-picture view of the steps we'll be using to process and run our data:
-
+Here is the big-picture view of the steps we'll be using to process and run our data.  Preprocessing steps that largely take place outside of the R environment include:
+1. prepping the species data: []()
+The model is run within Random Forests in R, using the follow steps:
 1. create sampling points in polygon location data: [process_polys](process_polys).
 1. attribute points with environmental variables: [attribute_points](attribute_points).
 1. create random forest model: [run_model](run_model).
