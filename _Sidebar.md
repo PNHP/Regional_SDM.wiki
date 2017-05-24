@@ -4,6 +4,7 @@ overview pages
 * [Organizing Files](organize_files)
 * [Prepping Species Data](PreppingSpeciesData)
 * [Prepping Environmental Data](Prepping_Environmental_Data)
+* [Adding Additional Environmental Variables to the Input Data](Adding_EnvVars_to_List)
 * [git_setup](git_setup)
 * [pre_model](pre_model)
 
