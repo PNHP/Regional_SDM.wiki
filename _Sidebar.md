@@ -1,4 +1,4 @@
-* [Aquatic Species Distribution Modeling](Aquatic Species Distribution Modeling)
+* [Aquatic Species Distribution Modeling](Home)
 
 overview pages
 * [Organizing Files](organize_files)
