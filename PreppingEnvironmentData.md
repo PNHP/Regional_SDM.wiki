@@ -10,7 +10,7 @@ The NHDPlus Version 2 dataset that includes stream reaches and catchments was do
 
 ### StreamCat Data
 
-StreamCat data was downloaded for the Ohio, Mid-Atlantic, and Great Lakes Regions. More information about the StreamCat data and for links to the data dictionary describing StreamCat variables can be found [here](ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/StreamCat/WelcomePage.html). The StreamCat datasets for the different regions were merged. Values in the StreamCat dataset refer to particular stream reaches and catchments in the NHDPlusV2 dataset and are linked through their COMID. Through this unique identifier, values for StreamCat variables can be joined to the NHD stream reaches and/or catchments for a geospatial representation of the variables.
+StreamCat datasets were downloaded for the Ohio, Mid-Atlantic, and Great Lakes Regions. More information about the StreamCat data and for links to the data dictionary describing StreamCat variables can be found [here](ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/StreamCat/WelcomePage.html). The StreamCat data for the different regions were merged. Although the StreamCat data are exclusively tabular, the values in the StreamCat dataset can be linked to the stream reaches and catchments in the NHDPlusV2 by their COMID. Through this unique identifier, values for StreamCat variables can be joined to the NHD stream reaches and/or catchments for a geospatial representation of the variables.
 
 ## Data Processing and Preparation
 
