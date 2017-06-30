@@ -8,6 +8,7 @@ The modeling approach presented here is the aquatic analogue to the methods deve
 
 Here is the big-picture view of the steps we'll be using to process and run our data.  Preprocessing steps that largely take place outside of the R environment include:
 1. prepping the species data: [PreppingSpeciesData](PreppingSpeciesData)
+1. prepping the environment data: [PreppingEnvironmentData](PreppingEnvironmentData)
 
 The model is run within Random Forests in R, using the follow steps:
 1. create sampling points in polygon location data: [process_polys](process_polys).
