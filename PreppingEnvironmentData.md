@@ -23,4 +23,6 @@ We used the 2011 National Land Cover Dataset (NLCD) to derive catchment level ri
 Table 1. Reclassification scheme used for preparing the NLCD data.
 ![](http://i.imgur.com/pnjxyZY.jpg)
 
+In order to derive a land cover layer that most accurately characterized the riparian area represented by the NLCD, we took the following processing steps:
+
 
