@@ -23,12 +23,18 @@ We used the 2011 National Land Cover Dataset (NLCD) to derive catchment level ri
 Table 1. Reclassification scheme used for preparing the NLCD data.
 ![](http://i.imgur.com/pnjxyZY.jpg)
 
+Using the vectorized flowlines to derive riparian land cover classifications would have inaccurately represented riparian land cover in areas where streams and/or rivers were large enough to to be visible on the NLCD layer. For example, in Figure 1, capturing the land use within a buffered flowline would have resulted in the majority of the riparian being classified as 'Open Water'. Therefore, we took steps to eliminate these inaccuracies. 
+
+![](http://i.imgur.com/h6qRJiD.png)
+Figure 1. Example of how flowline does not accurately represent the width of the river and how a generic riparian buffer on the flowline would have caused inaccuracies in the classification of riparian land covers.
+
+
 In order to derive a land cover layer that most accurately characterized the riparian area represented by the NLCD, we took the following processing steps:
 1. downloaded and compiled National Wetland Inventory datasets for states within the extent area
 1. selected 'Estuarine and Marine Deepwater', 'Freshwater Pond', 'Lake', and 'Riverine' types from the NWI layer
 1. from those selected in the NWI layer, selected those that intersected with NHD flowlines to exclude non-riverine water features
 1. converted selected NWI layer from feature to raster
-1. expanded the NWI raster layer by 3 cells
+1. expanded the NWI raster layer by 3 cells to capture all 'Open Water' cells in the NLCD raster
 1. used Con tool with NLCD layer as the input conditional raster, 'value = 5' as expression, the NWI_expand raster as the input true raster, and NWI_openwater raster as the output.
 1. used Expand tool with NWI_openwater as input and 4 cells as the expand distance to create a 120 meter buffer that represented the riparian
 1. used Cell Statistics tool to combine flowline buffer and NWI buffer - use riparian_combine120m as output
