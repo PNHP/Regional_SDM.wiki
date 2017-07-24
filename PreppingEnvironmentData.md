@@ -23,7 +23,7 @@ We used the 2011 National Land Cover Dataset (NLCD) to derive catchment level ri
 Table 1. Reclassification scheme used for preparing the NLCD data.
 ![](http://i.imgur.com/pnjxyZY.jpg)
 
-Using the vectorized flowlines to derive riparian land cover classifications would have inaccurately represented riparian land cover in areas where streams and/or rivers were large enough to to be visible on the NLCD layer. For example, in Figure 1, capturing the land use within a buffered flowline would have resulted in the majority of the riparian being classified as 'Open Water', instead of the true riparian that surrounds the open water. Therefore, we took the following steps to eliminate these inaccuracies and produced a raster layer that most accurately represents the riparian land cover classes (see Figure 2 for example):
+Using the vectorized flowlines to derive riparian land cover classifications would have inaccurately represented riparian land cover in areas where streams and/or rivers were large enough to to be visible on the NLCD layer. For example, in Figure 1, capturing the land use within a buffered flowline would have resulted in the majority of the riparian being classified as 'Open Water', instead of the true riparian that surrounds the open water. Therefore, we took the following steps to more accurately represent the riparian land cover classes (see Figure 2 for example of the produced riparian raster layer):
 
 1. downloaded and compiled National Wetland Inventory datasets for states within the extent area
 1. selected 'Estuarine and Marine Deepwater', 'Freshwater Pond', 'Lake', and 'Riverine' types from the NWI layer
