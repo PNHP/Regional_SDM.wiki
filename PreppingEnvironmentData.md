@@ -23,13 +23,8 @@ We used the 2011 National Land Cover Dataset (NLCD) to derive catchment level ri
 Table 1. Reclassification scheme used for preparing the NLCD data.
 ![](http://i.imgur.com/pnjxyZY.jpg)
 
-Using the vectorized flowlines to derive riparian land cover classifications would have inaccurately represented riparian land cover in areas where streams and/or rivers were large enough to to be visible on the NLCD layer. For example, in Figure 1, capturing the land use within a buffered flowline would have resulted in the majority of the riparian being classified as 'Open Water'. Therefore, we took steps to eliminate these inaccuracies. 
+Using the vectorized flowlines to derive riparian land cover classifications would have inaccurately represented riparian land cover in areas where streams and/or rivers were large enough to to be visible on the NLCD layer. For example, in Figure 1, capturing the land use within a buffered flowline would have resulted in the majority of the riparian being classified as 'Open Water', instead of the true riparian that surrounds the open water. Therefore, we took the following steps to eliminate these inaccuracies and produced a raster layer that most accurately represents the riparian land cover classes (see Figure 2 for example):
 
-![](http://i.imgur.com/h6qRJiD.png)
-Figure 1. Example of how flowline does not accurately represent the width of the river and how a generic riparian buffer on the flowline would have caused inaccuracies in the classification of riparian land covers.
-
-
-In order to derive a land cover layer that most accurately characterized the riparian area represented by the NLCD, we took the following processing steps:
 1. downloaded and compiled National Wetland Inventory datasets for states within the extent area
 1. selected 'Estuarine and Marine Deepwater', 'Freshwater Pond', 'Lake', and 'Riverine' types from the NWI layer
 1. from those selected in the NWI layer, selected those that intersected with NHD flowlines to exclude non-riverine water features
@@ -42,3 +37,9 @@ In order to derive a land cover layer that most accurately characterized the rip
 1. use Con tool to extract NLCD landcover within riparian
 
 
+![](http://i.imgur.com/h6qRJiD.png)
+Figure 1. Example of how flowline does not accurately represent the width of the river and how a generic riparian buffer on the flowline would have caused inaccuracies in the classification of riparian land covers.
+
+
+![](http://i.imgur.com/A6AmXcm.png)
+Figure 2. Example of riparian land cover raster layer that was created to exclude open water and include 120m of riparian land cover cover classes surrounding streams/rivers.
