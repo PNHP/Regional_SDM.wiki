@@ -24,5 +24,15 @@ Table 1. Reclassification scheme used for preparing the NLCD data.
 ![](http://i.imgur.com/pnjxyZY.jpg)
 
 In order to derive a land cover layer that most accurately characterized the riparian area represented by the NLCD, we took the following processing steps:
+1. downloaded and compiled National Wetland Inventory datasets for states within the extent area
+1. selected 'Estuarine and Marine Deepwater', 'Freshwater Pond', 'Lake', and 'Riverine' types from the NWI layer
+1. from those selected in the NWI layer, selected those that intersected with NHD flowlines to exclude non-riverine water features
+1. converted selected NWI layer from feature to raster
+1. expanded the NWI raster layer by 3 cells
+1. used Con tool with NLCD layer as the input conditional raster, 'value = 5' as expression, the NWI_expand raster as the input true raster, and NWI_openwater raster as the output.
+1. used Expand tool with NWI_openwater as input and 4 cells as the expand distance to create a 120 meter buffer that represented the riparian
+1. used Cell Statistics tool to combine flowline buffer and NWI buffer - use riparian_combine120m as output
+1. used Con tool to delete open water cells from riparian by using the NLCD as the conditional raster, 'Value <> 5' as expression, and riparian_combine120m as true raster
+1. use Con tool to extract NLCD landcover within riparian
 
 
