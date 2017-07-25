@@ -21,24 +21,27 @@ The following environmental variables found in the StreamCat dataset were used:
 We used the 2011 National Land Cover Dataset (NLCD) to derive catchment level riparian fragmentation metrics to be used in the aquatic models. The 16-class land cover classification scheme used by the 2011 NLCD was reclassified to 4 broad land cover classes that included natural, agriculture, developed, and open water (Table 1). The broader 4-class land cover  classification scheme allowed for more appropriate representation of land cover for wide-scale modeling. 
 
 Table 1. Reclassification scheme used for preparing the NLCD data.
+
 ![](http://i.imgur.com/pnjxyZY.jpg)
 
-Using the vectorized flowlines to derive riparian land cover classifications would have inaccurately represented riparian land cover in areas where streams and/or rivers were large enough to to be visible on the NLCD layer. For example, in Figure 1, capturing the land use within a buffered flowline would have resulted in the majority of the riparian being classified as 'Open Water', instead of the true riparian that surrounds the open water. Therefore, we took the following steps to more accurately represent the riparian land cover classes (see Figure 2 for example of the produced riparian raster layer):
+### Deriving Riparian Land Cover
+
+Using vectorized flowlines to derive riparian land cover classifications would have inaccurately represented riparian land cover in areas where streams and/or rivers are large enough to appear on the NLCD layer. For example, in Figure 1, capturing the land use within the buffered flowline would have resulted in the majority of the riparian being classified as 'Open Water', instead of the true riparian that surrounds the open water. Therefore, we took the following steps to more accurately represent the riparian land cover classes (see Figure 2 for example of the riparian raster layer produced by these steps and notice how it excludes the open water):
 
 1. downloaded and compiled National Wetland Inventory datasets for states within the extent area
 1. selected 'Estuarine and Marine Deepwater', 'Freshwater Pond', 'Lake', and 'Riverine' types from the NWI layer
 1. from those selected in the NWI layer, selected those that intersected with NHD flowlines to exclude non-riverine water features
 1. converted selected NWI layer from feature to raster
-1. expanded the NWI raster layer by 3 cells to capture all 'Open Water' cells in the NLCD raster
+1. expanded the NWI raster layer by 3 cells to capture all potential 'Open Water' cells in the NLCD raster
 1. used Con tool with NLCD layer as the input conditional raster, 'value = 5' as expression, the NWI_expand raster as the input true raster, and NWI_openwater raster as the output.
 1. used Expand tool with NWI_openwater as input and 4 cells as the expand distance to create a 120 meter buffer that represented the riparian
 1. used Cell Statistics tool to combine flowline buffer and NWI buffer - use riparian_combine120m as output
 1. used Con tool to delete open water cells from riparian by using the NLCD as the conditional raster, 'Value <> 5' as expression, and riparian_combine120m as true raster
-1. use Con tool to extract NLCD landcover within riparian
+1. used Con tool to extract NLCD landcover within riparian
 
 
 ![](http://i.imgur.com/h6qRJiD.png)
-Figure 1. Example of how flowline does not accurately represent the width of the river and how a generic riparian buffer on the flowline would have caused inaccuracies in the classification of riparian land covers.
+Figure 1. Example of how flowline did not accurately represent the width of the river and how a generic riparian buffer on the flowline would have caused inaccuracies in the classification of riparian land covers.
 
 
 ![](http://i.imgur.com/A6AmXcm.png)
