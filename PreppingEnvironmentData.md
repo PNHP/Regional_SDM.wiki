@@ -45,3 +45,17 @@ Figure 1. Example of how flowline did not accurately represent the width of the 
 
 ![](http://i.imgur.com/A6AmXcm.png)
 Figure 2. Example of riparian land cover raster layer that was created to exclude open water and include 120m of riparian land cover cover classes surrounding streams/rivers.
+
+### FRAGSTATS Metrics
+
+The 'FragstatsPrep.py' script was used to prepare the riparian land cover raster layer for use with FRAGSTATS. This script clips the riparian land cover raster layer by catchment and produces a new .tif file for each catchment. The script then produces a batch file that can be used as input into FRAGSTATS. FRAGSTATS was then used to calculate the following fragmentation metrics for each catchment:
+
+1. Percentage of Landscape
+1. Number of Patches
+1. Patch Density
+1. Mean Patch Area
+1. Radius of Gyration
+1. Shape Index
+1. Contiguity Index
+1. Proximity Index
+1. Patch Richness
