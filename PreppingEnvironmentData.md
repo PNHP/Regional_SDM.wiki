@@ -21,7 +21,6 @@ The following environmental variables found in the StreamCat dataset were used:
 We used the 2011 National Land Cover Dataset (NLCD) to derive catchment level riparian fragmentation metrics to be used in the aquatic models. The 16-class land cover classification scheme used by the 2011 NLCD was reclassified to 4 broad land cover classes that included natural, agriculture, developed, and open water (Table 1). The broader 4-class land cover  classification scheme allowed for more appropriate representation of land cover for wide-scale modeling. 
 
 Table 1. Reclassification scheme used for preparing the NLCD data.
-
 ![](http://i.imgur.com/pnjxyZY.jpg)
 
 ### Deriving Riparian Land Cover
